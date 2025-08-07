@@ -27,9 +27,9 @@ socketio = SocketIO(app)
 
 # Ensure upload directory exists
 os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
-
+current_directory = os.getcwd()
 # Gallery data storage (in production, use a database)
-GALLERY_DATA_FILE = 'gallery_data.json'
+GALLERY_DATA_FILE = os.path.join(current_directory,"gallery_data.json")
 
 def load_gallery_data():
     """Load gallery data from JSON file"""
