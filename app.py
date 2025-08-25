@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Flask Image Gallery Application
+Flask Image Gallery Application v2
 A simple web application to upload and display images in a gallery format.
 """
 
